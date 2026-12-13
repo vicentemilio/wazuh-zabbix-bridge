@@ -1,0 +1,7 @@
+services:
+  bridge:
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    env_file: ../config/.env
+    ports: ["8080:8080"]
+    restart: unless-stopped
+    read_only: true

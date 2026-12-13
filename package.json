@@ -1,0 +1,17 @@
+{
+  "name": "wazuh-zabbix-bridge",
+  "version": "0.1.0",
+  "description": "Open source bridge that forwards Wazuh security alerts to Zabbix with severity mapping and deduplication.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/",
+    "lint": "node --check src/index.js && find src tests -name '*.js' -exec node --check {} \\;"
+  },
+  "keywords": ["wazuh", "zabbix", "siem", "soc", "monitoring", "security-automation", "webhook"],
+  "author": "vicentemilio",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/vicentemilio/wazuh-zabbix-bridge.git" }
+}

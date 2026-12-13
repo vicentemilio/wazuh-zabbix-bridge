@@ -1,0 +1,13 @@
+[Unit]
+Description=Wazuh to Zabbix bridge
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/wazuh-zabbix-bridge
+EnvironmentFile=/opt/wazuh-zabbix-bridge/config/.env
+ExecStart=/usr/bin/node src/index.js
+User=wzbridge
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+[Install]
+WantedBy=multi-user.target
